@@ -40,7 +40,8 @@ Subito sotto viene visualizzato il file **README.md**, che contiene le regole de
 
 Avete due modi per svolgere un esercizio. In entrambi i casi, si tratta di modificare il file (o i file) speficati nelle regole (ad esempio, `exercise.c`), salvare le modifiche, e aspettare che la vostra soluzione sia valutata.
 
-1. **Repl.it**: il modo consigliato per svolgere gli esercizi è usando **Repl.it**. Per farlo, cliccate sul bottone nero in cima al **README**, con scritto **run on repl.it**. Se non lo vedete, aspettate un attimo e ricaricate la pagina
+### 1. **Repl.it**
+Il modo consigliato per svolgere gli esercizi è usando **Repl.it**. Per farlo, cliccate sul bottone nero in cima al **README**, con scritto **run on repl.it**. Se non lo vedete, aspettate un attimo e ricaricate la pagina
 * Dopo averci cliccato sopra, il vostro progetto verrà aperto in Repl.it. La schermata che vedrete sarà simile a questa
 ![repl1](https://user-images.githubusercontent.com/15092965/77093293-1653da00-6a0b-11ea-9716-0864644b032f.PNG)
 
@@ -55,10 +56,23 @@ Avete due modi per svolgere un esercizio. In entrambi i casi, si tratta di modif
 * Vi si apre un pannello con un bottone verde **commit & push** (**2**, nella foto). Scrivete nella casella di testo cosa avete fatto (`ho fatto tante belle cose!!!`), e poi cliccate il bottone
 * **Fatto!** ✔️ Le vostre modifiche verranno salvate su GitHub
 
-2. **Modificare il file direttamente su GitHub**: il secondo modo è più rapido e può essere fatto direttamente da GitHub. Dalla pagina dell'esercizio su GitHub, cliccate sul file che volete modificare (ad esempio, `exercise.c`). 
+### 2. **Modificare il file direttamente su GitHub**
+Il secondo modo è più rapido e può essere fatto direttamente da GitHub. Dalla pagina dell'esercizio su GitHub, cliccate sul file che volete modificare (ad esempio, `exercise.c`). 
 * Cliccate sulla penna (**Edit this file**), in alto a destra
 ![penna](https://user-images.githubusercontent.com/15092965/77091502-f02d3a80-6a08-11ea-9caf-2983a015eb34.PNG)
 * Modificate il file come volete
 * In fondo alla pagina, cliccate sul bottone **Commit changes** per salvare le modifiche (potete anche aggiungere un messaggio con scritto che cosa avete cambiato, se volete)
 
 :sparkles: Questo secondo modo è utile per fare piccole modifiche al file, ma **non vi consente di verificare immediatamente la correttezza del vostro programma**. Se possibile, usate il primo modo (**Repl.it**)
+
+### Vedere la valutazione dell'esercizio
+
+Dopo avere salvato le vostre modifiche, tornato sulla pagina GitHub dell'esercizio.
+* La vostra soluzione verrà controllata tramite diversi test automatici
+* Se la soluzione supera tutti i test, vedrete una piccola spunta ✔️ in alto a destra (vicino alla scritta **Latest commit ...**) 
+* Se qualche test non è stato superato, vedrete una :x: 
+* Per vedere cosa è andato storto, cliccate sulla :x: e selezionate **Details**
+* Vi si apre una schermata piuttosto misteriosa 🤔. Nel pannello nero dovrebbe esserci una :x:, vicino a **Run education/autograding@v1 (o qualcosa così). Cliccateci sopra
+* Qui potete vedere qualche informazione in più su cosa non ha funzionato nel test. Nell'esempio sotto, il programma calcola il valore sbagliato (*The output for test did not match...*)
+![github3](https://user-images.githubusercontent.com/15092965/77094684-2967a980-6a0d-11ea-9970-5a440269b7e3.PNG)
+
