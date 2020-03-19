@@ -45,4 +45,6 @@ Aggiungere gli studenti dalla scheda **Students** permette loro di accedere alla
 
 :arrow_forward: Come alternativa, possiamo mantenere un file (ad esempio un foglio Excel condiviso) dove mettiamo i link a tutti gli esercizi e ad altro materiale (ad esempio i video), e gli studenti prendono da lì quello che vogliono.
 
+***
 
+Ora possiamo creare esercizi! Che bello! :blossom::blossom::blossom:
