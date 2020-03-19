@@ -47,4 +47,4 @@ Aggiungere gli studenti dalla scheda **Students** permette loro di accedere alla
 
 ***
 
-:blossom::blossom::blossom: **Ora possiamo creare esercizi! Che bello!* :blossom::blossom::blossom:
+:blossom::blossom::blossom: **Ora possiamo creare esercizi! Che bello!** :blossom::blossom::blossom:
