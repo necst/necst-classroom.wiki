@@ -46,3 +46,23 @@ Esistono vari modi per testare il corretto funzionamento degli esercizi. Il cons
 5. **Expected Output**: il risultato atteso del test. Viene confrontato con tutto ciò che viene stampato da `printf` o simili. Se il programma stampa messaggi di testo (tipo `inserisci un valore`), cambiare l'opzione di **Comparison** da **Exact** a **Included** o **Regex**
 6. **Timeout**: tenere 10 minuti o valori simili
 7. **Points**: punti dati dal test-case, consiglio di metterli in modo che la somma dei punti dei vari test-case dell'esercizio faccia 100
+
+### Tips
+
+* **Passare un array di interi come input**: si può fare mettendo i valori nel **Run command**, tipo `./exercise 1 2 3 4`. All'interno del programma, vengono parsati come
+
+```
+for (int i = 0; i < argc - 1; i++) {
+    array[i] = atoi(argv[i + 1]);
+}
+```
+
+* **Passare un array di interi a scanf**: si può fare mettendo i valori, separati da spazi, nel campo **Inputs**, dopodichè vengono parsati come
+
+```
+for (int i = 0; i < N; i++) { // Devi sapere il numero N in qualche modo;
+    scanf("%d", &array[i]);
+}
+```
+
+* **Fare test più arzigogolati:** il **Run command** può eseguire script arbitrari, come in [questo caso](https://github.com/education/autograding-example-c/blob/master/test.sh) e in [questo](https://github.com/education/autograding-example-python) (usando Python). Combinando uno script bash con Python puoi anche pensare di generare input casuali, e verificare la correttezza del test come nello script bash sopra.
