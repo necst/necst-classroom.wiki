@@ -13,7 +13,7 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 * A questo punto, abbiamo una repository da cui partire. **Ci sono altre 3 cose che dobbiamo fare**
 1. **Scrivere il README:** inserire titolo e descrizione dell'esercizio nell'area apposita del template. Non serve modificare il resto del README.
 2. **Scrivere il codice di esempio:** modifica il file `exercise.c` come meglio credi. Puoi lasciarlo tutto vuoto, o inserire dei pezzetti di codice per aiutare gli studenti. Se scegli questa opzione, consiglio di delimitare con dei commenti (tipo `////////`) le aree dove gli studenti devono inserire il codice. Puoi anche fare più file, ma non complicare troppo le cose.
-3. **Scrivere i file di setup:**
+3. **Scrivere i file di setup:** se lo ritieni opportuno, puoi modificare i file di setup, come `Makefile`. Puoi anche creare file `.sh` per gestire test-case più complicati, come viene fatto vedere [qui](https://github.com/education/autograding-example-c), in `test.sh`. Leggi [come configurare i test-case](creare-test-case) per saperne di più
 
 
 ## Procedura passo-passo per creazione assignment
@@ -22,3 +22,5 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 * Selezionare *Individual assignment* (non abbiamo ancora provato i **group assignment**)
 * Impostare un titolo
 * Tenere pubbliche le repo (non possiamo fare altrimenti 🤔)
+
+### Creare test-case
