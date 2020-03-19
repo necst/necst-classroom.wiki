@@ -24,6 +24,7 @@ Creare un account è molto veloce!
 
 Dopo esservi registrati a GitHub e Repl.it, potete iniziare a guardare gli esercizi. Ogni esercizio è raggiungibile tramite un link che vi viene fornito dal professore. 
 
-Per adesso, provate a usare [questo link](https://classroom.github.com/a/yOSSasdV)
+Per adesso, provate a usare [questo link](https://classroom.github.com/a/yOSSasdV), che vi manda a un esercizio di esempio
 ☠️ **Attenzione** ☠️ **dovremmo sostituire questo link con un esercizio di test all'interno della classroom vera, altrimenti non sono sicuro che possa funzionare in futuro**
 
+Quando cliccate su un link di un esercizio, vi verrà creata una copia dell'esercizio collegata al vostro account. In ogni esercizio avete delle regole (il file **README.md**, che vedete appena si crea la copia dell'esercizio), e uno o più file C (ad esempio, `exercise.c`), dove scrivere il vostro codice. ☠️ **NON TOCCATE GLI ALTRI FILE** ☠️, servono a garantire che l'esercizio funzioni correttamente, e se li modificate l'esercizio smetterà di funzionare.
