@@ -16,7 +16,7 @@ Un'org può contenere più classroom, quindi questo processo deve essere fatto s
 * Inserire una mail di contatto. Consiglio di creare una mail ad-hoc, perchè verrà sommersa di notifiche ogni volta che qualcuno si iscrive ad un esercizio o invia una soluzione. Si possono disabilitare le notifiche, ma ci può essere utile tenerle attive e mandarle su una mail ad-hoc
 * *"This organization belongs to"*: possiamo mettere "My personal account", inserire altri valori (tipo *Necst* o *Politecnico di Milano* non sembra necessario)
 * Next. Qui è possibile invitare altri Admin o TA, ma si può fare anche dopo
-* **Finito!** :heavy_check_mark: Ora possiamo passare a creare classi ed esercizi 
+* **Fatto!** :heavy_check_mark: Ora possiamo passare a creare classi ed esercizi 
 
 # Creazione di una Github Classroom
 
@@ -31,4 +31,14 @@ Dopo avere creato l'org, o scelto una org esistente, possiamo creare una Github 
 * Date il nome alla classe, ad esempio **IEIM-2020**
 * Vi viene fornito un link che potete fornire ad **admin** e **TA** per farli iscrivere alla classe
 * :warning:**Importante**:warning:: è necessario che le persone a cui mandi il link siano owner della org di cui la classroom è parte, altrimenti il link li rimanda a un **404**. Per farli diventare owner, aprire la pagina della org (ad esempio **github.com/ieim**), andare sulla scheda **People**, e aggiungere gli ID Github delle persone desiderate. Quando richiesto, impostarli come **Owner**
+* Sulla pagina di **creazione Classroom**, clicca su **Continue** e poi **skip** quando viene richiesta la connessione a un *learning management system*
+* **Fatto!** :heavy_check_mark: Più o meno, c'è uno step opzionale! 🤔 Per ora però facciamo **Skip**
 
+### Aggiungere gli studenti
+
+Aggiungere gli studenti dalla scheda **Students** permette loro di accedere alla lista completa degli esercizi contenuti nella classroom. Purtroppo, non c'è un modo rapido per farlo.
+
+## Procedura passo-passo:
+* Cliccare su **Update students**
+* E' necessario inserire manualmente i nomi degli studenti nel box di testo (ad esempio, *Alberto Parravicini*, uno per riga. Puoi anche caricare un CSV, fatto con la stessa struttura
+* Per ognuno degli studenti aggiunti, clicca su **Link to GitHub account** e seleziona lo studente corrispondente. Questa opzione è disponibile solo per gli studenti che si sono iscritti a qualche assignment, e va fatta manualmente :scream::scream::scream:
