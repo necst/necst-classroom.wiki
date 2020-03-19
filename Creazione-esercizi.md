@@ -11,8 +11,8 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 2. **Fai una fork della repo di esempio**: dalla [repository di esempio](https://github.com/necst/tmplt-assignment-c), clicca in alto a destra **Fork**, e seleziona l'org desiderata (ad esempio **IEIM**). Rinomina il repo. ⚠️Sembra che questa cosa possa essere fatta una sola volta però, quindi meglio il metodo 1!
 * In entrambi i casi, fai diventare la repo un **template**. Dalla pagina della repo, clicca **Settings**, e poi spunta **Template repository**. Questo permette la creazione di tante repo a partire da questa, una per ogni studente
 * A questo punto, abbiamo una repository da cui partire. **Ci sono altre 3 cose che dobbiamo fare**
-1. **Scrivere il README:** 
-2. **Scrivere il codice di esempio:**
+1. **Scrivere il README:** inserire titolo e descrizione dell'esercizio nell'area apposita del template. Non serve modificare il resto del README.
+2. **Scrivere il codice di esempio:** modifica il file `exercise.c` come meglio credi. Puoi lasciarlo tutto vuoto, o inserire dei pezzetti di codice per aiutare gli studenti. Se scegli questa opzione, consiglio di delimitare con dei commenti (tipo `////////`) le aree dove gli studenti devono inserire il codice. Puoi anche fare più file, ma non complicare troppo le cose.
 3. **Scrivere i file di setup:**
 
 
