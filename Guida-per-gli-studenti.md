@@ -20,5 +20,10 @@ Creare un account è molto veloce!
 * Nella pagina che si apre, **confermate di voler usare l'account di GitHub per Repl.it**
 * **Fatto!** ✔️ Datevi un'altra pacca sulla spalla, avete creato tutti gli account che vi servono e potete iniziare a programmare
 
+# Svolgere esercizi online
 
+Dopo esservi registrati a GitHub e Repl.it, potete iniziare a guardare gli esercizi. Ogni esercizio è raggiungibile tramite un link che vi viene fornito dal professore. 
+
+Per adesso, provate a usare [questo link](https://classroom.github.com/a/yOSSasdV)
+☠️ **Attenzione** ☠️ **dovremmo sostituire questo link con un esercizio di test all'interno della classroom vera, altrimenti non sono sicuro che possa funzionare in futuro**
 
