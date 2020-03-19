@@ -7,8 +7,8 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 
 * Nel **README** di questa repository trovate tutti gli esempi da usare per creare esercizi. **Nel caso di esercizi C**, il punto di partenza è [questa repository](https://github.com/necst/tmplt-assignment-c).
 * Ora è necessario creare una nuova repository a partire da quella di esempio. Ci sono due modi per farlo, nel caso uno non funzioni.
-1. **Crea una nuova repository vuota**: nella pagina della org (ad esempio **IEIM**) selezionare il bottone verde con un libro e creare una nuova repo. Dare un nome e una descrizione, e lasciarla pubblica. Fare **Create repository**, e nella pagina seguente, fare **Import code**. Incolla il link alla [repository di esempio](https://github.com/necst/tmplt-assignment-c), e aspetta! :sunglasses:Pro-tip: se la fase d'importazione sembra bloccarsi, clicca sul nome della repo al centro! L'interfaccia di GitHub non è molto reattiva:sunglasses:
-2. **Fai una fork della repo di esempio**: dalla [repository di esempio](https://github.com/necst/tmplt-assignment-c), clicca in alto a destra **Fork**, e seleziona l'org desiderata (ad esempio **IEIM**). ⚠️Sembra che questa cosa possa essere fatta una sola volta però, quindi meglio il metodo 1!⚠️
+1. **Crea una nuova repository vuota**: nella pagina della org (ad esempio **IEIM**) selezionare il bottone verde con un libro e creare una nuova repo. Dare un nome e una descrizione, e lasciarla pubblica. Fare **Create repository**, e nella pagina seguente, fare **Import code**. Incolla il link alla [repository di esempio](https://github.com/necst/tmplt-assignment-c), e aspetta! :sunglasses:**Pro-tip:** se la fase d'importazione sembra bloccarsi, clicca sul nome della repo al centro! L'interfaccia di GitHub non è molto reattiva
+2. **Fai una fork della repo di esempio**: dalla [repository di esempio](https://github.com/necst/tmplt-assignment-c), clicca in alto a destra **Fork**, e seleziona l'org desiderata (ad esempio **IEIM**). ⚠️Sembra che questa cosa possa essere fatta una sola volta però, quindi meglio il metodo 1!
 
 
 ## Procedura passo-passo per creazione assignment
