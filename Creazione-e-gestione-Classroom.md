@@ -45,6 +45,20 @@ Aggiungere gli studenti dalla scheda **Students** permette loro di accedere alla
 
 :arrow_forward: Come alternativa, possiamo mantenere un file (ad esempio un foglio Excel condiviso) dove mettiamo i link a tutti gli esercizi e ad altro materiale (ad esempio i video), e gli studenti prendono da lì quello che vogliono.
 
+## Approvare Repl.it nell'organizzazione
+
+Repl.it è una piattaforma che permette agli studenti di modificare ed eseguire il proprio codice C da browser, ed è interata con GitHub, così che gli studenti possano committare il codice dopo averlo modificato e farlo valutare automaticamente.
+
+Per abilitare i commit, è necessario che Repl.it abbia accesso all'org. Farlo è un po' contorto però
+
+### Guida passo-passo
+
+* Andare su [Repl.it](https://repl.it/~)
+* Fare login usando un account GitHub che sia parte dell'org
+* Cliccare su **import repo** in alto a sinistra
+* Inserire il link di una repo che fa parte dell'org. Possibilmente, uno degli esercizi (se non hai ancora creato nessun esercizio, rimanda questo passaggio a dopo)
+* Fare una modifica qualunque alla repo importata in repl.it (anche aggiungere uno spazio nel README
+* 
 ***
 
 :blossom::blossom::blossom: **Ora possiamo creare esercizi! Che bello!** :blossom::blossom::blossom:
