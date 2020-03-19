@@ -66,3 +66,7 @@ for (int i = 0; i < N; i++) { // Devi sapere il numero N in qualche modo;
 ```
 
 * **Fare test più arzigogolati:** il **Run command** può eseguire script arbitrari, come in [questo caso](https://github.com/education/autograding-example-c/blob/master/test.sh) e in [questo](https://github.com/education/autograding-example-python) (usando Python). Combinando uno script bash con Python puoi anche pensare di generare input casuali, e verificare la correttezza del test come nello script bash sopra.
+
+## Valutare gli studenti
+
+Dalla schermata principale della classroom (trovata da [qui](https://classroom.github.com/classrooms/)) è possible vedere i risultati di ogni studente in ciascun assignment. Per ogni studente, si può vedere se ha passato il test ✔️ o no :x:, dare commenti (pulsate **Review**, ti apre la pull request), vedere i test superati o falliti (**View test**) o vedere il suo codice (**Go to repo**). 
