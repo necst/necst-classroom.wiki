@@ -33,3 +33,16 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 ⚠️**Attenzione:⚠️ non sembra possibile modificare il codice dell'esercizio dopo che l'assignment è stato creato.** Puoi cambiare i test, ma non il codice della repo template, perchè gli studenti hanno già fatto delle copie locali dalla repo template al momento della creazione dell'esercizio
 
 ### Creare test-case
+
+Esistono vari modi per testare il corretto funzionamento degli esercizi. Il consiglio è di creare almeno 3/4 casi di test, se possibile, per ogni esercizio.
+
+* Dal pannello di creazione/modifica dell'assignment, selezionare **Enable automatic grading** e poi **Add test**
+* Seleziona **Input/Output test**. Le altre opzioni danno semplicemente un numero minore di parametri di configurazione, puoi guardarle se vuoi degli esempi di configurazione di test
+* Si aprirà un pannello con varie opzioni, spiegate qui sotto
+1. **Test name**: il nome del test, metti quello che ti pare
+2. **Setup command**: i comandi eseguiti prima del test. Puoi ad esempio fare compilare il codice (cose tipo `gcc exercise.c -o exercise`, oppure `make build`), o installare librerie Python (`sudo -H pip3 install pytest`)
+3. **Run command**: il comando per eseguire il test, ad esempio (`./exercise` oppure `make run`). Se il test richiede flag o parametri di input, vanno specificati qui (tipo `./exercise 1 2 3 4`)
+4. **Inputs**: stringa che viene inserita nello standard input del programma, e consumata da cose tipo `scanf`
+5. **Expected Output**: il risultato atteso del test. Viene confrontato con tutto ciò che viene stampato da `printf` o simili. Se il programma stampa messaggi di testo (tipo `inserisci un valore`), cambiare l'opzione di **Comparison** da **Exact** a **Included** o **Regex**
+6. **Timeout**: tenere 10 minuti o valori simili
+7. **Points**: punti dati dal test-case, consiglio di metterli in modo che la somma dei punti dei vari test-case dell'esercizio faccia 100
