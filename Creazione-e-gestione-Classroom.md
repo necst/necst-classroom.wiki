@@ -58,7 +58,10 @@ Per abilitare i commit, è necessario che Repl.it abbia accesso all'org. Farlo �
 * Cliccare su **import repo** in alto a sinistra
 * Inserire il link di una repo che fa parte dell'org. Possibilmente, uno degli esercizi (se non hai ancora creato nessun esercizio, rimanda questo passaggio a dopo)
 * Fare una modifica qualunque alla repo importata in repl.it (anche aggiungere uno spazio nel README
-* 
+* :arrow_backward: A sinistra, clicca su **version control**, ti si apre la schermata per fare commit su GitHub. Inserisci un messaggio di commit (**obbligatorio**) e clicca sul bottone verde **commit & push**
+* Se tutto è andato correttamente, non funziona nulla e si apre un popup blu con scritto **Connect Repl.it to your GitHub Account**
+* Clicca sul bottone, e sulla schermata che si apre seleziona **All repositories** (cosi non bisogna più fare questo passaggio), poi **Approve, Install & Authorize**
+* Se vuoi, controlla che ora il commit funziona! Fatto! :heavy_check_mark:
 ***
 
 :blossom::blossom::blossom: **Ora possiamo creare esercizi! Che bello!** :blossom::blossom::blossom:
