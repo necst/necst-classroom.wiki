@@ -22,5 +22,14 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 * Selezionare *Individual assignment* (non abbiamo ancora provato i **group assignment**)
 * Impostare un titolo
 * Tenere pubbliche le repo (non possiamo fare altrimenti 🤔)
+* **Add starter code**: qui inserisci il link alla repo che hai creato poco fa. Deve essere inserita senza *github.com/* all'inizio! 
+* Lascia selezionato **Import starter code using a template repository**
+* Deadline: puoi metterla o meno, vedi tu
+* **Enable automatic grading**: qui puoi specificare i casi di test. Nella [sezione apposita](#creare-test-case) trovi più informazioni
+* Seleziona **Enable feedback pull requests**, questo è utile per poter mettere commenti al codice degli studenti
+* Clicca **Create assignment**
+* Ora hai un URL (bottone **Copy invitation link**) che può essere dato agli studenti per farli iscrivere
+
+⚠️**Attenzione:⚠️ non sembra possibile modificare il codice dell'esercizio dopo che l'assignment è stato creato.** Puoi cambiare i test, ma non il codice della repo template, perchè gli studenti hanno già fatto delle copie locali dalla repo template al momento della creazione dell'esercizio
 
 ### Creare test-case
