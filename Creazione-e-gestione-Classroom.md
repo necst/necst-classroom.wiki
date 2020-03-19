@@ -34,11 +34,15 @@ Dopo avere creato l'org, o scelto una org esistente, possiamo creare una Github 
 * Sulla pagina di **creazione Classroom**, clicca su **Continue** e poi **skip** quando viene richiesta la connessione a un *learning management system*
 * **Fatto!** :heavy_check_mark: Più o meno, c'è uno step opzionale! 🤔 Per ora però facciamo **Skip**
 
-### Aggiungere gli studenti
+## Aggiungere gli studenti
 
 Aggiungere gli studenti dalla scheda **Students** permette loro di accedere alla lista completa degli esercizi contenuti nella classroom. Purtroppo, non c'è un modo rapido per farlo.
 
-## Procedura passo-passo:
+### Procedura passo-passo:
 * Cliccare su **Update students**
 * E' necessario inserire manualmente i nomi degli studenti nel box di testo (ad esempio, *Alberto Parravicini*, uno per riga. Puoi anche caricare un CSV, fatto con la stessa struttura
 * Per ognuno degli studenti aggiunti, clicca su **Link to GitHub account** e seleziona lo studente corrispondente. Questa opzione è disponibile solo per gli studenti che si sono iscritti a qualche assignment, e va fatta manualmente :scream::scream::scream:
+
+:arrow_forward: Come alternativa, possiamo mantenere un file (ad esempio un foglio Excel condiviso) dove mettiamo i link a tutti gli esercizi e ad altro materiale (ad esempio i video), e gli studenti prendono da lì quello che vogliono.
+
+
