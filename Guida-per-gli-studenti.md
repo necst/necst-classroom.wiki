@@ -27,4 +27,24 @@ Dopo esservi registrati a GitHub e Repl.it, potete iniziare a guardare gli eserc
 Per adesso, provate a usare [questo link](https://classroom.github.com/a/yOSSasdV), che vi manda a un esercizio di esempio
 ☠️ **Attenzione** ☠️ **dovremmo sostituire questo link con un esercizio di test all'interno della classroom vera, altrimenti non sono sicuro che possa funzionare in futuro**
 
-Quando cliccate su un link di un esercizio, vi verrà creata una copia dell'esercizio collegata al vostro account. In ogni esercizio avete delle regole (il file **README.md**, che vedete appena si crea la copia dell'esercizio), e uno o più file C (ad esempio, `exercise.c`), dove scrivere il vostro codice. ☠️ **NON TOCCATE GLI ALTRI FILE** ☠️, servono a garantire che l'esercizio funzioni correttamente, e se li modificate l'esercizio smetterà di funzionare.
+Quando cliccate su un link di un esercizio, vi verrà creata una copia dell'esercizio collegata al vostro account. 
+La pagina principale dell'esercizio dovrebbe essere fatta cosi
+![github](https://user-images.githubusercontent.com/15092965/77090782-ed7e1580-6a07-11ea-9dc8-56f0703370fe.PNG)
+
+In alto vedete una lista di file, che contiene il file **README.md** con le regole (che viene visualizzato più in basso), e uno o più file C (ad esempio, `exercise.c`), dove scrivere il vostro codice. 
+☠️ **NON TOCCATE GLI ALTRI FILE** ☠️, servono a garantire che l'esercizio funzioni correttamente, e se li modificate l'esercizio smetterà di funzionare.
+
+Subito sotto viene visualizzato il file **README.md**, che contiene le regole dell'esercizio e un po' di consigli su come utilizzare Repl.it e farvi valutare l'esercizio.
+
+## Svolgere esercizi
+
+Avete due modi per svolgere un esercizio. In entrambi i casi, si tratta di modificare il file (o i file) speficati nelle regole (ad esempio, `exercise.c`), salvare le modifiche, e aspettare che la vostra soluzione sia valutata.
+
+1. **Repl.it**
+
+2. **Modificare il file direttamente su GitHub**: il secondo modo è più rapido e può essere fatto direttamente da GitHub.D Dalla pagina dell'esercizio su GitHub, cliccate sul file che volete modificare (ad esempio, `exercise.c`). 
+* Cliccate sulla penna (**Edit this file**), in alto a destra
+![penna](https://user-images.githubusercontent.com/15092965/77091502-f02d3a80-6a08-11ea-9caf-2983a015eb34.PNG)
+* Modificate il file come volete
+* In fondo alla pagina, cliccate sul bottone **Commit changes** per salvare le modifiche (potete anche aggiungere un messaggio con scritto che cosa avete cambiato, se volete)
+:sparkles: Questo secondo modo è utile per fare piccole modifiche al file, ma **non vi consente di verificare immediatamente la correttezza del vostro programma**. Se possibile, usate il primo modo (**Repl.it**)
