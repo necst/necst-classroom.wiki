@@ -30,9 +30,9 @@ Per adesso, provate a usare [questo link](https://classroom.github.com/a/yOSSasd
 Quando cliccate su un link di un esercizio, vi verrà creata una copia dell'esercizio collegata al vostro account. 
 La pagina principale dell'esercizio dovrebbe essere fatta cosi
 
-😎 **Consiglio** 😎 se vuoi vedere l'immagine più in grande, cliccaci sopra con il tasto destro del mouse e scegli **apri immagine in una nuova scheda** (in inglese, *open image in a new tab*) 
-
 ![github](https://user-images.githubusercontent.com/15092965/77090782-ed7e1580-6a07-11ea-9dc8-56f0703370fe.PNG)
+
+😎 **Consiglio** 😎 se vuoi vedere l'immagine più in grande, cliccaci sopra con il tasto destro del mouse e scegli **apri immagine in una nuova scheda** (in inglese, *open image in a new tab*) 
 
 In alto vedete una lista di file, che contiene il file **README.md** con le regole (che viene visualizzato più in basso), e uno o più file C (ad esempio, `exercise.c`), dove scrivere il vostro codice. 
 ☠️ **NON TOCCATE GLI ALTRI FILE** ☠️, servono a garantire che l'esercizio funzioni correttamente, e se li modificate l'esercizio smetterà di funzionare.
