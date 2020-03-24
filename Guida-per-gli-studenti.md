@@ -46,7 +46,7 @@ Il modo consigliato per svolgere gli esercizi è usando **Repl.it**. Per farlo, 
 ![repl1](https://user-images.githubusercontent.com/15092965/77093293-1653da00-6a0b-11ea-9716-0864644b032f.PNG)
 
 * A sinistra potete scegliere il file da visualizzare nella schermata al centro. All'inizio viene visualizzato il **README**, ma potete scegliere di vedere `exercise.c`
-* In alto, c'è un bottone verde chiamato **Run**. **Se lo premete il vostro programma verrà eseguito!**😮 
+* In alto, c'è un bottone verde chiamato **Run**. **Se lo premete il vostro programma verrà eseguito!** 😮 
 * Se il programma non è scritto correttamente, nella finestra nera a destra vedrete dei messaggi d'errore 😢 
 * Se è scritto correttamente, il programma potrà visualizzare dei messaggi nella schermata nera
 * Se il vostro programma richiede di inserire dei valori, potete farlo nella schermata nera dopo averlo avviato. Ricordate di premere *Invio* per confermare l'inserimento dei valori
@@ -72,7 +72,7 @@ Dopo avere salvato le vostre modifiche, tornato sulla pagina GitHub dell'eserciz
 * Se la soluzione supera tutti i test, vedrete una piccola spunta ✔️ in alto a destra (vicino alla scritta **Latest commit ...**) 
 * Se qualche test non è stato superato, vedrete una :x: 
 * Per vedere cosa è andato storto, cliccate sulla :x: e selezionate **Details**
-* Vi si apre una schermata piuttosto misteriosa 🤔. Nel pannello nero dovrebbe esserci una :x:, vicino a **Run education/autograding@v1 (o qualcosa così). Cliccateci sopra
+* Vi si apre una schermata piuttosto misteriosa 🤔. Nel pannello nero dovrebbe esserci una :x:, vicino a **Run education/autograding@v1** (o qualcosa così). Cliccateci sopra
 * Qui potete vedere qualche informazione in più su cosa non ha funzionato nel test. Nell'esempio sotto, il programma calcola il valore sbagliato (*The output for test did not match...*)
 ![github3](https://user-images.githubusercontent.com/15092965/77094684-2967a980-6a0d-11ea-9970-5a440269b7e3.PNG)
 
