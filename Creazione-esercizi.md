@@ -7,10 +7,20 @@ Per creare un assignment, è necessario creare una repo su GitHub che contenga l
 
 * Nel **README** di questa repository trovate tutti gli esempi da usare per creare esercizi. **Nel caso di esercizi C**, il punto di partenza è [questa repository](https://github.com/necst/tmplt-assignment-c).
 * Ora è necessario creare una nuova repository a partire da quella di esempio. Ci sono due modi per farlo, nel caso uno non funzioni.
-1. **Crea una nuova repository vuota**: nella pagina della org (ad esempio **IEIM**) selezionare il bottone verde con un libro e creare una nuova repo. Dare un nome e una descrizione, e lasciarla pubblica. Fare **Create repository**, e nella pagina seguente, fare **Import code**. Incolla il link alla [repository di esempio](https://github.com/necst/tmplt-assignment-c), e aspetta! :sunglasses:**Pro-tip:** se la fase d'importazione sembra bloccarsi, clicca sul nome della repo al centro! L'interfaccia di GitHub non è molto reattiva
-2. **Fai una fork della repo di esempio**: dalla [repository di esempio](https://github.com/necst/tmplt-assignment-c), clicca in alto a destra **Fork**, e seleziona l'org desiderata (ad esempio **IEIM**). Rinomina il repo. ⚠️Sembra che questa cosa possa essere fatta una sola volta però, quindi meglio il metodo 1!
-* In entrambi i casi, fai diventare la repo un **template**. Dalla pagina della repo, clicca **Settings**, e poi spunta **Template repository**. Questo permette la creazione di tante repo a partire da questa, una per ogni studente
-* A questo punto, abbiamo una repository da cui partire. **Ci sono altre 3 cose che dobbiamo fare**
+1. Crea una nuova repository vuota: nella pagina della org (ad esempio **IEIM**) selezionare il bottone verde con un libro e creare una nuova repo. Dare un nome e una descrizione, lasciarla pubblica e non aggiungere o modificare nessun’altra impostazione, quindi proseguire con il pulsante **Create repository**
+2. Clona in locale la repository appena creata (trovi il collegamento nella sezione **Quick setup**)
+3. All’interno della repository, crea un file vuoto chiamato `.keep` ed esegui il primo commit e push (:warning: questo passaggio, compreso il push è fondamentale per costruire la repository in modo corretto)
+4. Scarica come ZIP la repository d’esempio per il tipo di esercizio. Per farlo, visita la pagina della repository d’esempio, seleziona sulla destra **Clone or download** e poi **Download ZIP**
+5. Estrai il contenuto dello ZIP appena scaricato all’interno della repository che hai clonato poco fa. :warning: Presta attenzione ad estrarre il contenuto direttamente nella radice della repository, senza sottocartelle intermedie. Inoltre, nel contenuto sono presenti anche file e cartelle nascosti; anche questi è fondamentale che siano copiati. (quick tip per linux\macOs: se l’archivio è stato estratto nella cartella `/abc/tmplt-assignment-c-master` e il repository si trova in `/cdf/repository`, puoi usare il comando `rsync -av /abc/tmplt-assignment-c-master/ /cdf/repository/`, prestando attenzione alle `/` finali; il comando farà tutto quanto richiesto in questo passaggio)
+6. Fai commit e push di tutte le modifiche alla repository.
+7. Fai diventare la repo un template. Dalla pagina della repo, clicca Settings e poi spunta Template repository. Questo permette la creazione di tante repo a partire da questa, una per ogni studente
+
+A questo punto la repository è pronta per lo sviluppo dell’esercizio.
+
+:warning: NON CREARE PER NESSUN MOTIVO NUOVE BRANCH O TAG IN QUESTA REPOSITORY. :warning:
+Farlo attiverà il Workflow che genera i contenuti dinamici del **README**, creando collegamenti che poi gli studenti non saranno in grado di utilizzare. I normali commit non causano nessun problema, puoi farne quanti ne vuoi!
+
+**Ci sono altre 3 cose che dobbiamo fare**
 1. **Scrivere il README:** inserire titolo e descrizione dell'esercizio nell'area apposita del template. Non serve modificare il resto del README.
 2. **Scrivere il codice di esempio:** modifica il file `exercise.c` come meglio credi. Puoi lasciarlo tutto vuoto, o inserire dei pezzetti di codice per aiutare gli studenti. Se scegli questa opzione, consiglio di delimitare con dei commenti (tipo `////////`) le aree dove gli studenti devono inserire il codice. Puoi anche fare più file, ma non complicare troppo le cose.
 3. **Scrivere i file di setup:** se lo ritieni opportuno, puoi modificare i file di setup, come `Makefile`. Puoi anche creare file `.sh` per gestire test-case più complicati, come viene fatto vedere [qui](https://github.com/education/autograding-example-c), in `test.sh`. Leggi [come configurare i test-case](#creare-test-case) per saperne di più
